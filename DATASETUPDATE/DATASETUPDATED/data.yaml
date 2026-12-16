@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['ball', 'goggles', 'tictac', 'tictac box']
+
+roboflow:
+  workspace: vaibhavs-workspace-d5eir
+  project: yolo-rqcre
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/vaibhavs-workspace-d5eir/yolo-rqcre/dataset/2
